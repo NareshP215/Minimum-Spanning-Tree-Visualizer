@@ -1,0 +1,59 @@
+.controls-container {
+    text-align: center;
+    margin: 20px;
+}
+
+.controls-container button {
+    padding: 8px 20px;
+    /* same padding for all buttons */
+    margin: 0 6px;
+    /* spacing between buttons */
+    min-width: 100px;
+    /* equal width */
+    font-size: 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+    background-color: #2563eb;
+    /* default button color */
+    transition: background 0.2s;
+}
+
+.controls-container button:hover {
+    background-color: #1e40af;
+    /* hover color */
+}
+
+/* Optional: Different colors for specific buttons */
+.controls-container .play-btn {
+    background-color: #22c55e;
+}
+
+.controls-container .play-btn:hover {
+    background-color: #16a34a;
+}
+
+.controls-container .pause-btn {
+    background-color: #f59e0b;
+}
+
+.controls-container .pause-btn:hover {
+    background-color: #b45309;
+}
+
+.controls-container .next-btn {
+    background-color: #6366f1;
+}
+
+.controls-container .next-btn:hover {
+    background-color: #4338ca;
+}
+
+.controls-container .reset-btn {
+    background-color: #ef4444;
+}
+
+.controls-container .reset-btn:hover {
+    background-color: #b91c1c;
+}

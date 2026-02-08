@@ -1,0 +1,456 @@
+.modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal {
+    background: #1e293b;
+    padding: 20px 30px;
+    border-radius: 12px;
+    width: 400px;
+    color: white;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.modal h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.form-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.form-row input {
+    flex: 1;
+    padding: 5px 8px;
+    border-radius: 6px;
+    border: 1px solid #334155;
+    background: #0f172a;
+    color: white;
+}
+
+.form-row button {
+    padding: 5px 10px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.form-row button:hover {
+    background: #1e40af;
+}
+
+.summary {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.btn.primary {
+    padding: 8px 20px;
+    background: #22c55e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn.primary:hover {
+    background: #16a34a;
+}
+
+.modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(15, 23, 42, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    width: 400px;
+    max-width: 90%;
+    position: relative;
+    color: white;
+}
+
+.close-btn {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+}
+
+.form-row {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.form-row input {
+    flex: 1;
+    padding: 6px 8px;
+    border-radius: 6px;
+    border: none;
+}
+
+.btn.primary {
+    padding: 8px 16px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.summary {
+    background: #111827;
+    padding: 10px;
+    border-radius: 6px;
+    margin: 10px 0;
+}
+
+.form-row {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+    align-items: center;
+    /* vertically align inputs and button */
+}
+
+.form-row input {
+    flex: 1;
+    /* inputs take equal space */
+    padding: 6px 8px;
+    border-radius: 6px;
+    border: 1px solid #334155;
+    background: #0f172a;
+    color: white;
+}
+
+.form-row button {
+    flex: 0 0 90px;
+    /* fixed width for button */
+    padding: 6px 10px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.form-row button:hover {
+    background: #1e40af;
+}
+
+.form-row.edge-row input {
+    flex: 1;
+    /* each input same width */
+    min-width: 50px;
+    /* prevent too small on narrow screens */
+}
+
+
+.modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(15, 23, 42, 0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal {
+    background: #1e293b;
+    padding: 25px 30px;
+    border-radius: 12px;
+    width: 420px;
+    max-width: 90%;
+    color: white;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.modal h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.close-btn {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.form-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    align-items: center;
+}
+
+.form-row input {
+    flex: 1;
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: 1px solid #334155;
+    background: #0f172a;
+    color: white;
+}
+
+.form-row button {
+    flex: 0 0 90px;
+    /* fixed width */
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.form-row button:hover {
+    background: #1e40af;
+}
+
+.edge-row input {
+    min-width: 60px;
+}
+
+.summary {
+    background: #111827;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.form-footer {
+    text-align: center;
+}
+
+.btn.primary {
+    padding: 8px 20px;
+    background-color: #22c55e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn.primary:hover {
+    background-color: #16a34a;
+}
+
+.list-item {
+    display: inline-flex;
+    align-items: center;
+    background: #1f2937;
+    padding: 3px 8px;
+    border-radius: 6px;
+    margin-right: 6px;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.list-item button {
+    margin-left: 4px;
+    background: #2563eb;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    padding: 2px 5px;
+    cursor: pointer;
+}
+
+.list-item button:hover {
+    background: #1e40af;
+}
+
+.list-item {
+    display: inline-flex;
+    align-items: center;
+    background: #1f2937;
+    padding: 4px 8px;
+    border-radius: 6px;
+    margin-right: 6px;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.list-item button {
+    margin-left: 4px;
+    background: #2563eb;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    padding: 2px 5px;
+    cursor: pointer;
+}
+
+.list-item button:hover {
+    background: #1e40af;
+}
+
+/* Edges Table */
+.edges-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+}
+
+.edges-table th,
+.edges-table td {
+    border: 1px solid #334155;
+    padding: 6px 8px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.edges-table th {
+    background: #2563eb;
+    color: white;
+    border-radius: 4px;
+}
+
+.edges-table td button {
+    margin: 0 2px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 2px 6px;
+    cursor: pointer;
+}
+
+.edges-table td button:hover {
+    background: #1e40af;
+}
+
+/* Reset button */
+.btn.reset {
+    background: #ef4444;
+    margin-left: 10px;
+}
+
+.btn.reset:hover {
+    background: #b91c1c;
+}
+
+.btn.reset {
+    background-color: #ef4444 !important;
+    color: white !important;
+    margin-left: 10px;
+}
+
+.btn.reset:hover {
+    background-color: #b91c1c !important;
+}
+
+.btn {
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    padding: 6px 12px;
+    color: white;
+}
+
+.btn.primary {
+    background-color: #22c55e;
+}
+
+.btn.primary:hover {
+    background-color: #16a34a;
+}
+
+.btn.reset {
+    background-color: #ef4444;
+    margin-left: 10px;
+}
+
+.btn.reset:hover {
+    background-color: #b91c1c;
+}
+
+.form-footer {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    /* space between buttons */
+}
+
+.btn {
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    padding: 8px 20px;
+    /* same padding for all buttons */
+    color: white;
+    min-width: 120px;
+    /* ensures same width */
+    text-align: center;
+    font-size: 14px;
+}
+
+.btn.primary {
+    background-color: #22c55e;
+}
+
+.btn.primary:hover {
+    background-color: #16a34a;
+}
+
+.btn.reset {
+    background-color: #ef4444;
+}
+
+.btn.reset:hover {
+    background-color: #b91c1c;
+}

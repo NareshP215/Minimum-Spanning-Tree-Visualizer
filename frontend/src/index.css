@@ -1,0 +1,124 @@
+body {
+  background: #0f172a;
+  color: white;
+  font-family: Arial;
+}
+
+.title {
+  text-align: center;
+}
+
+.graph {
+  background: #020617;
+  border-radius: 10px;
+  margin: auto;
+  display: block;
+}
+
+.edge {
+  stroke: #64748b;
+  stroke-width: 2;
+}
+
+.edge.active {
+  stroke: #22c55e;
+  stroke-width: 4;
+}
+
+.edge.skipped {
+  stroke: #ef4444;
+  stroke-dasharray: 5;
+}
+
+.weight {
+  fill: white;
+  font-size: 12px;
+}
+
+.node {
+  fill: #1e293b;
+  stroke: white;
+  stroke-width: 2;
+}
+
+.node-label {
+  fill: white;
+  font-size: 12px;
+}
+
+.controls {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.controls button {
+  margin: 5px;
+  padding: 8px 14px;
+}
+
+.panel {
+  background: #020617;
+  padding: 10px;
+  margin: 10px auto;
+  width: 400px;
+  border-radius: 8px;
+}
+
+.node.start {
+  fill: #facc15;
+}
+
+.node.visited {
+  fill: #fb923c;
+}
+
+.algo-wrapper {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.container {
+  width: 50%;
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.edge {
+  stroke: #999;
+  stroke-width: 2;
+}
+
+.edge.active {
+  stroke: orange;
+  stroke-width: 4;
+}
+
+.edge.mst {
+  stroke: green;
+  stroke-width: 4;
+}
+
+.algo-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  position: relative;
+}
+
+/* CENTER VERTICAL LINE */
+.algo-wrapper::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 5%;
+  transform: translateX(-50%);
+  height: 90%;
+  width: 2px;
+  background: linear-gradient(to bottom,
+      transparent,
+      #475569,
+      transparent);
+}
+
